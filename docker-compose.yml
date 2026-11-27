@@ -1,0 +1,16 @@
+services:
+  spark-demo:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: chmury26-spark-ml:3.5.6
+    container_name: spark-ml-demo
+    volumes:
+      - ./:/app
+    ports:
+      - "4040:4040"
+    environment:
+      - SPARK_LOCAL_IP=127.0.0.1
+      - DEMO_SCALE=${DEMO_SCALE:-1}
+      - DEMO_TICKET
+    command: ["python3", "-m", "demos.run_all_demos"]

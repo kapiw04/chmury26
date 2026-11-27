@@ -1,0 +1,16 @@
+# Python & Spark
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Datasets generated on the first demo run
+data/generated/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
